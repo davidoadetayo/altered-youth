@@ -7,7 +7,7 @@ function displayProducts(items) {
         <article class="featured-card" data-id="${product.id}">
             <a href="../product/?id=${product.id}" class="product-link">
                 <div class="product-image">
-                    <img src="${product.image}" alt="${product.name}">
+                    <img src="${product.image}" alt="${product.name}" loading="lazy">
                 </div>
 
                 <h3>${product.name}</h3>
