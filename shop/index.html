@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop Men's & Women's Clothing | Altered Youth</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/shop.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="../" class="logo">Altered Youth</a>
+
+        <ul class="nav-links">
+          <li><a href="../">Home</a></li>
+          <li><a href="../shop/">Shop</a></li>
+          <li><a href="../about/">About</a></li>
+          <li><a href="../contact/">Contact</a></li>
+        </ul>
+
+        <a href="../shop/" class="nav-button">Shop Now</a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+
+      <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-header">
+          <a href="../" class="mobile-logo">ALTERED YOUTH</a>
+          <button class="menu-close" id="menu-close" aria-label="Close menu">
+            &times;
+          </button>
+        </div>
+
+        <ul>
+          <li><a href="./">Home</a></li>
+          <li><a href="./shop/">Shop</a></li>
+          <li><a href="./about/">About</a></li>
+          <li><a href="./contact/">Contact</a></li>
+        </ul>
+
+        <a href="../shop/" class="mobile-shop-button">Shop Now</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="shop-header">
+        <p>EXPLORE OUR COLLECTION</p>
+        <h1>Discover Your Style.</h1>
+        <span>Explore pieces made to express who you are.</span>
+      </section>
+
+      <section class="shop-section">
+        <div class="shop-toolbar">
+          <h2>All Products</h2>
+
+          <div class="shop-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="men">Men</button>
+            <button class="filter-btn" data-filter="women">Women</button>
+          </div>
+        </div>
+
+        <div class="shop-grid" id="product-grid"></div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h2>ALTERED YOUTH</h2>
+          <p>Wear your identity.</p>
+        </div>
+
+        <div class="footer-grid">
+          <div class="footer-links">
+            <a href="../">Home</a>
+            <a href="../shop/">Shop</a>
+            <a href="../about/">About</a>
+            <a href="../contact/">Contact</a>
+          </div>
+
+          <div class="footer-social">
+            <a href="https://www.snapchat.com/add/alteredwear" target="_blank"
+              >Snapchat</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Altered Youth. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="../js/products.js"></script>
+    <script src="../js/shop.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>
