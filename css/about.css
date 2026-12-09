@@ -28,7 +28,11 @@
 
 .about-image {
     height: 520px;
-    background: #e5e0d8;
+}
+
+.about-image img{
+    width: 100%;
+    height: 100%;
 }
 
 .about-text {

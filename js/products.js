@@ -1,31 +1,10 @@
 const products = [
   {
     id: 1,
-    name: "THE STATEMENT",
-    category: "men",
-    price: 12000,
-    image: "../assets/images/products/product-01/product-img.jpeg",
-    description:
-      "A clean, effortless piece designed for everyday wear. Made to bring comfort and style together, with a versatile look that works for different occasions. Style it your way and make it your own..",
-    sizes: ["M", "L", "XL"],
-    colors: [
-      "Black",
-      "White",
-      "Red",
-      "Blue",
-      "Green",
-      "Yellow",
-      "Brown",
-      "Pink",
-    ],
-    availability: "ready-made",
-  },
-  {
-    id: 2,
     name: "THE OFFSET",
     category: "women",
     price: 15000,
-    image: "../assets/images/products/product-02/product-img.png",
+    image: "../assets/images/products/product-01/product-img.webp",
     description:
       "A clean, effortless piece designed for everyday wear. Made to bring comfort and style together, with a versatile look that works for different occasions. Style it your way and make it your own..",
     sizes: ["M", "L", "XL"],
@@ -42,11 +21,11 @@ const products = [
     availability: "made-to-order",
   },
   {
-    id: 3,
+    id: 2,
     name: "THE UNMEASURED",
     category: "men",
     price: 18000,
-    image: "../assets/images/products/product-03/product-img.png",
+    image: "../assets/images/products/product-02/product-img.webp",
     description:
       "A clean, effortless piece designed for everyday wear. Made to bring comfort and style together, with a versatile look that works for different occasions. Style it your way and make it your own..",
     sizes: ["M", "L", "XL"],
@@ -63,11 +42,11 @@ const products = [
     availability: "ready-made",
   },
   {
-    id: 4,
-    name: "THE OFFSET",
-    category: "women",
-    price: 20000,
-    image: "../assets/images/products/product-04/product-img.png",
+    id: 3,
+    name: "THE STATEMENT",
+    category: "men",
+    price: 12000,
+    image: "../assets/images/products/product-03/product-img.webp",
     description:
       "A clean, effortless piece designed for everyday wear. Made to bring comfort and style together, with a versatile look that works for different occasions. Style it your way and make it your own..",
     sizes: ["M", "L", "XL"],
@@ -81,6 +60,6 @@ const products = [
       "Brown",
       "Pink",
     ],
-    availability: "made-to-order",
+    availability: "ready-made",
   },
 ];
