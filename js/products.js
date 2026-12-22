@@ -3,7 +3,7 @@ const products = [
     id: 1,
     name: "THE OFFSET",
     category: "women",
-    price: 15000,
+    price: 12000,
     image: "../assets/images/products/product-01/product-img.webp",
     description:
       "A clean, effortless piece designed for everyday wear. Made to bring comfort and style together, with a versatile look that works for different occasions. Style it your way and make it your own..",
@@ -24,7 +24,7 @@ const products = [
     id: 2,
     name: "THE UNMEASURED",
     category: "men",
-    price: 18000,
+    price: 12000,
     image: "../assets/images/products/product-02/product-img.webp",
     description:
       "A clean, effortless piece designed for everyday wear. Made to bring comfort and style together, with a versatile look that works for different occasions. Style it your way and make it your own..",
